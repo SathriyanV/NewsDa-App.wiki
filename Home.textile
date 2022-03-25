@@ -1,0 +1,5 @@
+Make File Updates 
+
+To add Provisioning profile details and Account details as param with the Make file commands, we need to follow two steps. 
+# djs
+# dlkmkmsd
