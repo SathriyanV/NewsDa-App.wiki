@@ -1,16 +1,24 @@
-* Make File Updates 
+Make File Updates 
 
 To add Provisioning profile details and Account details as param with the Make file commands, we need to follow two steps. 
 
-1. Archiving Process 
+* Archiving Process
+* Exporting Process 
 
-1. Exporting Process 
-
-*** Archiving Process 
+Archiving Process 
 
 Use the archiving command below to archive the build. 
 
-<img width="890" alt="Screenshot 2022-03-25 at 10 21 48 AM" src="https://user-images.githubusercontent.com/45495777/160150726-66cb3018-a855-428a-95d0-1701f1a1fa6b.png">
+<pre><code>xcodebuild \
+    clean \
+    archive \
+    -workspace BranchApp.xcworkspace \
+    -scheme BranchApp \
+    -allowProvisioningUpdates \
+    -authenticationKeyPath ./Build/AuthKey_W5WFFQWZ85.p8 \
+    -authenticationKeyID "W5WFFQWZ855" \
+    -authenticationKeyIssuerID "69a6de89-fa65-47e3-e053-5b8c7c11a4d10" \
+    -archivePath ./Build/Archive/BranchApp.xcarchive</code></pre>
  
 clean: Command to clean the project folder 
 
